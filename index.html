@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Cleaning Authority - Fort Worth | Cleaning Services — Fort Worth, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Inter:wght@400;500;600&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#66a038;--yellow:#F59E0B;--bg:#FAFAF7;--bg-light:#F0F7FF;--bg-yellow:#FEF9C3;--text:#111827;--gray:#6B7280;--footer:#477027}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+
+/* TOP BAR */
+.top-bar{background:var(--primary);color:#fff;text-align:center;padding:9px 5%;font-size:.78rem;font-weight:600;letter-spacing:.04em;display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
+.top-bar a{color:#fff;font-weight:700}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:#fff;border-bottom:2px solid var(--primary);box-shadow:0 2px 16px rgba(0,0,0,.07);padding:0 5%;height:68px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:10px;font-family:'Nunito',sans-serif;font-size:1.1rem;font-weight:900;color:var(--primary)}
+.nav-logo img{height:40px;object-fit:contain}
+.nav-phone{font-family:'Nunito',sans-serif;font-size:.9rem;font-weight:800;color:var(--primary);display:flex;align-items:center;gap:8px}
+.nav-cta{background:var(--yellow);color:var(--text);font-family:'Nunito',sans-serif;font-size:.85rem;font-weight:800;padding:10px 20px;border-radius:50px;box-shadow:0 4px 14px rgba(245,158,11,.3);transition:transform .15s}
+.nav-cta:hover{transform:translateY(-1px)}
+
+/* HERO */
+.hero{min-height:90vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0;padding:80px 5% 60px}
+.hero-text{padding-right:40px}
+.hero-eyebrow{font-family:'Caveat',cursive;font-size:1.2rem;color:var(--primary);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.hero h1{font-family:'Nunito',sans-serif;font-size:clamp(2.2rem,5vw,3.5rem);font-weight:900;line-height:1.1;margin-bottom:16px;color:var(--text)}
+.hero h1 span{color:var(--yellow);display:block}
+.hero-sub{font-size:1rem;color:var(--gray);margin-bottom:28px;line-height:1.75;max-width:480px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+.btn-primary{background:var(--primary);color:#fff;font-family:'Nunito',sans-serif;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:50px;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:transform .15s}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-yellow{background:var(--yellow);color:var(--text);font-family:'Nunito',sans-serif;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:50px;box-shadow:0 4px 14px rgba(245,158,11,.35);transition:transform .15s}
+.btn-yellow:hover{transform:translateY(-1px)}
+.trust-badges{display:flex;flex-wrap:wrap;gap:8px}
+.trust-badge{font-size:.72rem;font-weight:700;color:var(--gray);background:#f1f5f9;border-radius:50px;padding:5px 12px;display:flex;align-items:center;gap:4px}
+.hero-img-wrap{position:relative}
+.hero-img-wrap img{width:100%;height:480px;object-fit:cover;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.15)}
+.hero-rating-badge{position:absolute;bottom:20px;left:-20px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 8px 24px rgba(0,0,0,.12);display:flex;align-items:center;gap:10px}
+.hero-rating-badge .stars{color:var(--yellow);font-size:1rem;letter-spacing:2px}
+.hero-rating-badge .rating-text{font-size:.78rem;font-weight:700;line-height:1.3}
+
+/* STATS BAR */
+.stats-bar{background:var(--primary);color:#fff;padding:28px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stat-num{font-family:'Nunito',sans-serif;font-size:2rem;font-weight:900;line-height:1}
+.stat-lbl{font-size:.72rem;font-weight:600;opacity:.8;margin-top:4px}
+
+/* SECTIONS */
+section{padding:72px 5%}
+.container{max-width:1140px;margin:0 auto}
+.eyebrow{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin-bottom:8px}
+.section-title{font-family:'Nunito',sans-serif;font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:900;color:var(--text);margin-bottom:12px;line-height:1.2}
+.section-title span{color:var(--yellow)}
+.section-sub{font-size:.95rem;color:var(--gray);margin-bottom:44px;max-width:540px;line-height:1.75}
+.alt-section{background:var(--bg-light)}
+.yellow-section{background:var(--bg-yellow)}
+
+/* SERVICES */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.svc-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);transition:transform .2s,box-shadow .2s;border-top:4px solid var(--primary)}
+.svc-card:hover{transform:translateY(-5px);box-shadow:0 12px 32px rgba(0,0,0,.12)}
+.svc-card-img{height:140px;overflow:hidden}
+.svc-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.svc-card:hover .svc-card-img img{transform:scale(1.06)}
+.svc-card-body{padding:18px 16px}
+.svc-icon{font-size:1.8rem;margin-bottom:8px}
+.svc-card-body h3{font-family:'Nunito',sans-serif;font-size:.95rem;font-weight:800;color:var(--text);margin-bottom:4px}
+.svc-card-body p{font-size:.78rem;color:var(--gray);line-height:1.6}
+
+/* BEFORE/AFTER */
+.before-after{width:100%;height:360px;object-fit:cover;border-radius:16px;box-shadow:0 8px 32px rgba(0,0,0,.12)}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.about-img-wrap img{width:100%;height:420px;object-fit:cover;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.12)}
+.about-text h2{font-family:'Nunito',sans-serif;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;line-height:1.2;margin-bottom:16px}
+.about-text h2 span{color:var(--yellow)}
+.about-text p{font-size:.92rem;color:var(--gray);line-height:1.85;margin-bottom:12px}
+.check-list{list-style:none;padding:0;margin:16px 0;display:flex;flex-direction:column;gap:8px}
+.check-list li{display:flex;align-items:center;gap:9px;font-size:.88rem;font-weight:700;color:var(--text)}
+.check-list li::before{content:'✓';color:var(--primary);font-weight:900;font-size:1rem;flex-shrink:0}
+.owner-sig{font-family:'Caveat',cursive;font-size:1.4rem;color:var(--primary);margin-top:16px}
+.owner-title{font-size:.75rem;color:var(--gray);font-weight:600;margin-top:2px}
+
+/* REVIEWS */
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.rev-card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 4px 20px rgba(0,0,0,.07);border-left:4px solid var(--yellow)}
+.rev-stars{color:var(--yellow);font-size:.95rem;margin-bottom:10px;letter-spacing:2px}
+.rev-text{font-size:.85rem;color:#374151;line-height:1.75;margin-bottom:12px;font-style:italic}
+.rev-author{font-weight:800;font-size:.82rem;color:var(--primary)}
+.rev-location{font-size:.72rem;color:var(--gray);margin-top:2px}
+
+/* AREAS */
+.areas-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.area-pill{background:#fff;border:2px solid var(--primary);color:var(--primary);font-family:'Nunito',sans-serif;font-weight:700;font-size:.8rem;padding:7px 16px;border-radius:50px}
+
+/* PRICING */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.price-card{background:#fff;border-radius:16px;padding:28px 24px;box-shadow:0 4px 20px rgba(0,0,0,.07);border:2px solid #e5e7eb;position:relative}
+.price-card.popular{border-color:var(--primary);transform:scale(1.03)}
+.popular-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--primary);color:#fff;font-size:.65rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 14px;border-radius:50px}
+.price-tier{font-family:'Nunito',sans-serif;font-weight:900;font-size:1rem;color:var(--text);margin-bottom:8px}
+.price-amount{font-family:'Nunito',sans-serif;font-weight:900;font-size:2.4rem;color:var(--primary);line-height:1;margin-bottom:4px}
+.price-freq{font-size:.72rem;color:var(--gray);margin-bottom:16px}
+.price-features{list-style:none;padding:0;display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+.price-features li{font-size:.8rem;color:var(--gray);display:flex;align-items:center;gap:7px}
+.price-features li::before{content:'✓';color:var(--primary);font-weight:900;flex-shrink:0}
+.price-cta{display:block;text-align:center;background:var(--primary);color:#fff;font-family:'Nunito',sans-serif;font-weight:800;font-size:.85rem;padding:11px 20px;border-radius:50px;transition:opacity .15s}
+.price-card.popular .price-cta{background:var(--yellow);color:var(--text)}
+
+/* CTA BAND */
+.cta-band{background:var(--primary);padding:60px 5%;text-align:center;color:#fff}
+.cta-band h2{font-family:'Nunito',sans-serif;font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:900;margin-bottom:14px}
+.cta-band p{font-size:1rem;opacity:.9;margin-bottom:32px;font-weight:500}
+
+/* FOOTER */
+footer{background:var(--footer);color:rgba(255,255,255,.6);padding:48px 5% 28px;text-align:center}
+.footer-logo{font-family:'Nunito',sans-serif;font-weight:900;font-size:1.3rem;color:#fff;margin-bottom:14px}
+.footer-info{font-size:.82rem;line-height:2.2;margin-bottom:20px;font-weight:600}
+.footer-info a{color:rgba(255,255,255,.8)}
+.footer-bottom{font-size:.7rem;color:rgba(255,255,255,.3);border-top:1px solid rgba(255,255,255,.08);padding-top:18px;line-height:2}
+
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:32px;padding-top:60px}.hero-text{padding-right:0}.hero-img-wrap img{height:300px}.about-grid{grid-template-columns:1fr;gap:36px}.pricing-grid{grid-template-columns:1fr}.price-card.popular{transform:none}.stats-bar{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.stats-bar{grid-template-columns:1fr;gap:16px}.hero-btns{flex-direction:column}.btn-primary,.btn-yellow{text-align:center}}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">📞 Call or Text Anytime: <a href="tel:8173396905">(817) 339-6905</a> &nbsp;·&nbsp; Serving Fort Worth, TX</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><span>The Cleaning Authority - Fort Worth</span></div>
+  <div style="display:flex;align-items:center;gap:16px">
+    <div class="nav-phone">📞 (817) 339-6905</div>
+    <a href="#contact" class="nav-cta">Get Free Quote</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="background:var(--bg)">
+  <div class="hero-text">
+    <div class="hero-eyebrow">⭐ 4.9 Stars · 50+ Reviews</div>
+    <h1>Fort Worth's Trusted Cleaning Team<span>Trusted Cleaning in Fort Worth</span></h1>
+    <p class="hero-sub">The Cleaning Authority - Fort Worth has been serving Fort Worth, TX with professional cleaning services you can count on. We treat every home and business like …</p>
+    <div class="hero-btns">
+      <a href="tel:8173396905" class="btn-primary">📞 Call (817) 339-6905</a>
+      <a href="#contact" class="btn-yellow">✨ Free Quote</a>
+    </div>
+    <div class="trust-badges"><span class="trust-badge">⭐ 5-Star Rated</span></div>
+  </div>
+  <div class="hero-img-wrap">
+    <img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-hero-PKHSywWssFvCk9DHb8Z7xH.webp" alt="The Cleaning Authority - Fort Worth" loading="eager">
+    <div class="hero-rating-badge">
+      <div><div class="stars">★★★★★</div></div>
+      <div class="rating-text"><strong>4.9 Stars</strong><br>50+ Google Reviews</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div><div class="stat-num">500+</div><div class="stat-lbl">Spaces Cleaned</div></div>
+  <div><div class="stat-num">4.9★</div><div class="stat-lbl">Google Rating</div></div>
+  <div><div class="stat-num">100%</div><div class="stat-lbl">Satisfaction</div></div>
+  <div><div class="stat-num">7+</div><div class="stat-lbl">Trust Badges</div></div>
+</div>
+
+<!-- SERVICES -->
+<section class="alt-section" id="services">
+  <div class="container">
+    <div class="eyebrow">What We Offer</div>
+    <h2 class="section-title">Professional Cleaning <span>Services</span></h2>
+    <p class="section-sub">Every space gets our full attention — on time, on budget, done right.</p>
+    <div class="svc-grid">
+      
+      <div class="svc-card">
+        <div class="svc-card-img"><img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-residential-4TRZLvdBGPa3j5rJMBPLai.webp" alt="Home Cleaning" loading="lazy"></div>
+        <div class="svc-card-body">
+          <div class="svc-icon">🏠</div>
+          <h3>Home Cleaning</h3>
+          <p>Professional, reliable home cleaning from our trained team.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-img"><img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-commercial-iXBbqZYFzWHk9iU9RWPFXK.webp" alt="Office Cleaning" loading="lazy"></div>
+        <div class="svc-card-body">
+          <div class="svc-icon">🏢</div>
+          <h3>Office Cleaning</h3>
+          <p>Professional, reliable office cleaning from our trained team.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-img"><img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-residential-4TRZLvdBGPa3j5rJMBPLai.webp" alt="Deep Cleaning" loading="lazy"></div>
+        <div class="svc-card-body">
+          <div class="svc-icon">✨</div>
+          <h3>Deep Cleaning</h3>
+          <p>Professional, reliable deep cleaning from our trained team.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-img"><img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-commercial-iXBbqZYFzWHk9iU9RWPFXK.webp" alt="Move In/Move Out" loading="lazy"></div>
+        <div class="svc-card-body">
+          <div class="svc-icon">📦</div>
+          <h3>Move In/Move Out</h3>
+          <p>Professional, reliable move in/move out from our trained team.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-img"><img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-residential-4TRZLvdBGPa3j5rJMBPLai.webp" alt="Post-Construction" loading="lazy"></div>
+        <div class="svc-card-body">
+          <div class="svc-icon">🏗️</div>
+          <h3>Post-Construction</h3>
+          <p>Professional, reliable post-construction from our trained team.</p>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-card-img"><img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-commercial-iXBbqZYFzWHk9iU9RWPFXK.webp" alt="Commercial" loading="lazy"></div>
+        <div class="svc-card-body">
+          <div class="svc-icon">🌿</div>
+          <h3>Commercial</h3>
+          <p>Professional, reliable commercial from our trained team.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE/AFTER -->
+<section style="padding:0 5% 60px;background:var(--bg-light)">
+  <div class="container">
+    <img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-before-after-ZUNV4u4whmrxS6hJrLhWgt.webp" alt="Before and after cleaning" class="before-after" loading="lazy">
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="background:var(--bg)">
+  <div class="container">
+    <div class="eyebrow">Transparent Pricing</div>
+    <h2 class="section-title">Simple Plans, <span>No Surprises</span></h2>
+    <p class="section-sub">All plans include eco-friendly products, background-checked staff, and 100% satisfaction guarantee.</p>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-tier">Basic Clean</div>
+        <div class="price-amount">$99</div>
+        <div class="price-freq">per visit</div>
+        <ul class="price-features">
+          <li>Kitchen & bathrooms</li>
+          <li>Dusting & vacuuming</li>
+          <li>Mopping all floors</li>
+          <li>Trash removal</li>
+        </ul>
+        <a href="#contact" class="price-cta">Get Started</a>
+      </div>
+      <div class="price-card popular">
+        <div class="popular-badge">Most Popular</div>
+        <div class="price-tier">Standard Clean</div>
+        <div class="price-amount">$149</div>
+        <div class="price-freq">per visit</div>
+        <ul class="price-features">
+          <li>Everything in Basic</li>
+          <li>Inside appliances</li>
+          <li>Window sills & blinds</li>
+          <li>Baseboards & fixtures</li>
+          <li>Priority scheduling</li>
+        </ul>
+        <a href="#contact" class="price-cta">Get Started</a>
+      </div>
+      <div class="price-card">
+        <div class="price-tier">Deep Clean</div>
+        <div class="price-amount">$229</div>
+        <div class="price-freq">per visit</div>
+        <ul class="price-features">
+          <li>Everything in Standard</li>
+          <li>Inside cabinets & drawers</li>
+          <li>Walls & ceiling fans</li>
+          <li>Garage & patio</li>
+          <li>Carpet spot treatment</li>
+        </ul>
+        <a href="#contact" class="price-cta">Get Started</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="alt-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap"><img src="https://d2xsxph8kpxj0f.cloudfront.net/89650243/63LVSiy3nr8ASj4KGSojWB/local-team-bcubQBmYE4X5SP8g982deC.webp" alt="The Cleaning Authority - Fort Worth team" loading="lazy"></div>
+      <div class="about-text">
+        <div class="eyebrow">About Us</div>
+        <h2>We're Your Neighbors,<span>Not a Corporation.</span></h2>
+        <p>The Cleaning Authority - Fort Worth has been serving Fort Worth, TX with professional cleaning services you can count on. We treat every home and business like our own.</p>
+        
+        <div class="owner-sig">The Cleaning</div>
+        <div class="owner-title">Owner, The Cleaning Authority - Fort Worth</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <div class="eyebrow">Customer Reviews</div>
+    <h2 class="section-title">What Our <span>Customers Say</span></h2>
+    <div class="rev-grid">
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Absolutely spotless every time. They pay attention to details I didn't even ask about. Never going back to anyone else."</p><div class="rev-author">Jennifer M.</div><div class="rev-location">Fort Worth Resident</div></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Booked for a move-out clean and my landlord said it was the cleanest unit they'd seen. Got my full deposit back instantly."</p><div class="rev-author">Marcus T.</div><div class="rev-location">Fort Worth Resident</div></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p class="rev-text">"Honest pricing, shows up on time, leaves the place looking incredible. Exactly what I needed for my small office."</p><div class="rev-author">Sarah K.</div><div class="rev-location">Small Business Owner, Fort Worth</div></div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- CTA BAND -->
+<div class="cta-band" id="contact">
+  <h2>Ready for a Cleaner Space?</h2>
+  <p>Free estimates · Same-week scheduling · 100% satisfaction guaranteed</p>
+  <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+    <a href="tel:8173396905" class="btn-yellow">📞 Call (817) 339-6905</a>
+    <a href="mailto:" class="btn-primary" style="background:#fff;color:var(--primary)">✉️ Send a Message</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  
+  <div class="footer-logo">The Cleaning Authority - Fort Worth</div>
+  <div class="footer-info">
+    📍 Fort Worth, TX &nbsp;·&nbsp;
+    📞 <a href="tel:8173396905">(817) 339-6905</a> &nbsp;·&nbsp;
+    
+  </div>
+  <div class="footer-bottom">© 2026 The Cleaning Authority - Fort Worth. All rights reserved.<br>
+  To unsubscribe from future emails, reply "unsubscribe" to the email that brought you here.<br>
+  <span style="opacity:.5">Demo site by Remarketize LLC · 8110 Cypress Plaza Dr STE 201, Jacksonville FL 32256</span></div>
+</footer>
+
+</body></html>
